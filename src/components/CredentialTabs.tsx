@@ -15,6 +15,9 @@ export function CredentialTabs({ tabs }: CredentialTabsProps) {
       items={tabs.map((tab) => ({
         key: String(tab.id),
         label: tab.title,
+        // Render every panel up front so all credentials are in the DOM for
+        // search engines, not only the tab a visitor has opened.
+        forceRender: true,
         children: (
           <SkillTabItem item={tab} />
         ),
