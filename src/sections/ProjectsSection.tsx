@@ -10,13 +10,13 @@ export function ProjectsSection() {
   const [selectedItem, setSelectedItem] = useState<PortfolioItem | null>(null);
 
   return (
-    <section id="projects" className="section-block section-block--alt">
+    <section id="projects" className="section-block">
       <div className="site-container">
         <Space orientation="vertical" size="large" className="mb-8 w-full">
           <SectionHeading
             kicker="Selected work"
             title="Projects"
-            description="Client engagements across travel, retail, nonprofit, and telecom—representative of larger programs and launches."
+            description="Client engagements across travel, retail, nonprofit, and telecom—plus personal projects I design, build, and run myself."
           />
         </Space>
         <Row gutter={[20, 20]}>

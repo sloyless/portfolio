@@ -1,4 +1,4 @@
-import { Image, Modal, Space, Typography } from 'antd';
+import { Modal, Space, Typography } from 'antd';
 import type { PortfolioItem } from '../types/models';
 
 const { Text, Title } = Typography;
@@ -36,11 +36,11 @@ export function PortfolioDetailModal({
       }
     >
       {item ? (
-        <Image
+        <img
           src={item.image}
           alt={`${item.title} — ${item.client}, ${item.date}`}
+          decoding="async"
           className="portfolio-detail-modal-image"
-          preview={false}
         />
       ) : null}
     </Modal>

@@ -3,6 +3,8 @@ import { Flex, Layout, Typography } from 'antd';
 const { Footer } = Layout;
 const { Text } = Typography;
 
+const currentYear = new Date().getFullYear();
+
 export function SiteFooter() {
   return (
     <Footer className="site-footer">
@@ -13,7 +15,7 @@ export function SiteFooter() {
         gap="middle"
       >
         <Text className="!text-white/60">
-          © {new Date().getFullYear()} Sean Loyless
+          © {currentYear} Sean Loyless
         </Text>
       </Flex>
     </Footer>

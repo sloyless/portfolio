@@ -139,6 +139,20 @@ export const skills: Skill[] = [
 
 export const portfolioItems: PortfolioItem[] = [
   {
+    id: 202604,
+    date: '2026',
+    title: 'POW! Comic Book Manager',
+    client: 'Personal project',
+    image: '/assets/portfolio/pow.jpg',
+  },
+  {
+    id: 202308,
+    date: '2023',
+    title: 'BurgerTime',
+    client: 'Personal project',
+    image: '/assets/portfolio/burgertime.jpg',
+  },
+  {
     id: 202010,
     date: '2020',
     title: 'United Cargo',
@@ -162,7 +176,7 @@ export const portfolioItems: PortfolioItem[] = [
   {
     id: 201803,
     date: '2018',
-    title: 'Childrens Defense Fund',
+    title: 'Children’s Defense Fund',
     client: 'IBM iX',
     image: '/assets/portfolio/cdf.jpg',
   },
@@ -183,7 +197,7 @@ export const portfolioItems: PortfolioItem[] = [
   {
     id: 201404,
     date: '2013',
-    title: 'Blackberry',
+    title: 'BlackBerry',
     client: 'Razorfish',
     image: '/assets/portfolio/blackberry.jpg',
   },

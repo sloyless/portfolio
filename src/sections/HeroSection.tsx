@@ -1,4 +1,4 @@
-import { Col, Image, Row, Space, Typography } from 'antd';
+import { Col, Row, Space, Typography } from 'antd';
 import { intro } from '../data/content';
 
 const { Title, Paragraph, Text } = Typography;
@@ -12,11 +12,13 @@ export function HeroSection() {
         <Row gutter={[32, 32]} align="middle">
           <Col xs={24} md={9} lg={8}>
             <div className="headshot-frame">
-              <Image
+              <img
                 src="/assets/images/newheadshot.jpg"
                 alt="Sean Loyless"
+                width={640}
+                height={640}
+                fetchPriority="high"
                 className="headshot-image"
-                preview={false}
               />
             </div>
           </Col>

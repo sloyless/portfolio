@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta
       name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+      content="width=device-width, initial-scale=1"
     />
     <title>Sean Loyless | Lead Software Engineer</title>
     <meta name="author" content="Sean Loyless" />
@@ -49,37 +49,114 @@
       content="Sean Loyless — Lead Software Engineer, portfolio"
     />
 
-    <link rel="icon" href="/assets/images/logo-notag.svg" type="image/svg+xml" />
-    <link
-      rel="apple-touch-icon"
-      href="/assets/images/newheadshot.jpg"
-    />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#212529" />
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Sean Loyless",
-        "jobTitle": "Lead Software Engineer",
-        "url": "https://seanloyless.com/",
-        "image": "https://seanloyless.com/assets/images/newheadshot.jpg",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "New York",
-          "addressRegion": "NY",
-          "addressCountry": "US"
-        },
-        "sameAs": [
-          "https://github.com/sloyless",
-          "https://www.linkedin.com/in/seanloyless/"
-        ],
-        "knowsAbout": [
-          "React",
-          "TypeScript",
-          "Web development",
-          "Mobile development",
-          "Accessibility"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://seanloyless.com/#website",
+            "url": "https://seanloyless.com/",
+            "name": "Sean Loyless",
+            "alternateName": "seanloyless.com",
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://seanloyless.com/#profilepage",
+            "url": "https://seanloyless.com/",
+            "name": "Sean Loyless | Lead Software Engineer",
+            "isPartOf": {
+              "@id": "https://seanloyless.com/#website"
+            },
+            "mainEntity": {
+              "@id": "https://seanloyless.com/#person"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://seanloyless.com/#person",
+            "name": "Sean Loyless",
+            "url": "https://seanloyless.com/",
+            "image": "https://seanloyless.com/assets/images/newheadshot.jpg",
+            "jobTitle": "Lead Software Engineer",
+            "worksFor": {
+              "@type": "Organization",
+              "name": "The Walt Disney Company"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "The Art Institute of Houston"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "New York",
+              "addressRegion": "NY",
+              "addressCountry": "US"
+            },
+            "sameAs": [
+              "https://github.com/sloyless",
+              "https://www.linkedin.com/in/seanloyless/"
+            ],
+            "knowsAbout": [
+              "React",
+              "TypeScript",
+              "Next.js",
+              "React Native",
+              "Node.js",
+              "Angular",
+              "Design systems",
+              "Web accessibility",
+              "Mobile development"
+            ],
+            "hasCredential": [
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "IBM Accessibility Advocate",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "IBM"
+                }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "IBM Design Thinking Practitioner",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "IBM"
+                }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "IBM Carbon Design System — React",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "IBM"
+                }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "JavaScript (Basic)",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "HackerRank"
+                }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Full Stack Web Development Certification",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "freeCodeCamp"
+                }
+              }
+            ]
+          }
         ]
       }
     </script>

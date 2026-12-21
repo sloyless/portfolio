@@ -15,7 +15,7 @@ export function PortfolioCard({ item, onSelect }: PortfolioCardProps) {
     <Card
       hoverable
       variant="borderless"
-      className="portfolio-card text-light"
+      className="portfolio-card"
       tabIndex={onSelect ? 0 : undefined}
       role={onSelect ? 'button' : undefined}
       aria-label={
@@ -34,10 +34,14 @@ export function PortfolioCard({ item, onSelect }: PortfolioCardProps) {
       }
       styles={{ body: { display: 'none', padding: 0 } }}
       cover={
-        <div
-          className="portfolio-card-cover"
-          style={{ backgroundImage: `url('${item.image}')` }}
-        >
+        <div className="portfolio-card-cover">
+          <img
+            src={item.image}
+            alt=""
+            loading="lazy"
+            decoding="async"
+            className="portfolio-card-image"
+          />
           <div className="portfolio-card-details">
             <Space orientation="vertical" size={0} className="w-full">
               <Title
