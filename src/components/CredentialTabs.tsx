@@ -16,9 +16,7 @@ export function CredentialTabs({ tabs }: CredentialTabsProps) {
         key: String(tab.id),
         label: tab.title,
         children: (
-          <div className="credential-panel">
-            <SkillTabItem item={tab} />
-          </div>
+          <SkillTabItem item={tab} />
         ),
       }))}
     />

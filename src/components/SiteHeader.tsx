@@ -1,6 +1,5 @@
 import { GithubOutlined, LinkedinOutlined } from '@ant-design/icons';
 import { Button, Flex, Layout } from 'antd';
-import { scrollToSection } from '../utils/scrollToSection';
 
 const { Header } = Layout;
 
@@ -25,10 +24,6 @@ export function SiteHeader() {
           href="#about"
           title="The Portfolio of Sean Loyless"
           className="shrink-0"
-          onClick={(event) => {
-            event.preventDefault();
-            scrollToSection('#about');
-          }}
         >
           <img
             src="/assets/images/logo-notag.svg"
@@ -51,8 +46,8 @@ export function SiteHeader() {
             <Button
               key={link.href}
               type="text"
+              href={link.href}
               className="site-header-nav-link"
-              onClick={() => scrollToSection(link.href)}
             >
               {link.label}
             </Button>
@@ -65,7 +60,8 @@ export function SiteHeader() {
             href="https://github.com/sloyless"
             target="_blank"
             rel="noreferrer"
-            title="Github profile of Sean Loyless"
+            title="GitHub profile of Sean Loyless"
+            aria-label="GitHub profile of Sean Loyless"
             className="social-link !text-white/60 hover:!text-white"
             icon={<GithubOutlined />}
           />
@@ -75,6 +71,7 @@ export function SiteHeader() {
             target="_blank"
             rel="noreferrer"
             title="LinkedIn profile of Sean Loyless"
+            aria-label="LinkedIn profile of Sean Loyless"
             className="social-link !text-white/60 hover:!text-white"
             icon={<LinkedinOutlined />}
           />

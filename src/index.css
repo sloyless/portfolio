@@ -6,8 +6,10 @@
   --bs-light: rgb(248, 249, 250);
 }
 
-html {
-  scroll-behavior: smooth;
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 html,
