@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>fifty. Saturday, July 31, 2027</title>
+    <meta
+      name="description"
+      content="Sean is turning fifty. Save the date: Saturday, July 31, 2027, New York City."
+    />
+    <!-- Invitation page: keep it out of search results and the sitemap. -->
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://seanloyless.com/fifty/" />
+    <meta property="og:title" content="Sean is turning fifty." />
+    <meta
+      property="og:description"
+      content="Save the date: Saturday, July 31, 2027, New York City."
+    />
+    <meta
+      property="og:image"
+      content="https://seanloyless.com/fifty/share.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="The word fifty in white italics over a black record on a red sleeve"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="theme-color" content="#d01c0c" />
+    <link rel="icon" href="/fifty/icon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/fifty/fonts/bodoni-moda-latin-opsz-italic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <style>
+      @font-face {
+        font-family: "Bodoni Moda";
+        font-style: italic;
+        font-weight: 400 900;
+        font-display: swap;
+        src: url("/fifty/fonts/bodoni-moda-latin-opsz-italic.woff2")
+          format("woff2");
+      }
+      @font-face {
+        font-family: "Jost";
+        font-weight: 400;
+        font-display: swap;
+        src: url("/fifty/fonts/jost-latin-400-normal.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Jost";
+        font-weight: 500;
+        font-display: swap;
+        src: url("/fifty/fonts/jost-latin-500-normal.woff2") format("woff2");
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html {
+        background: #d01c0c;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        container-type: inline-size;
+        color: #fff;
+        font:
+          400 20px/1.5 Jost,
+          Futura,
+          "Century Gothic",
+          sans-serif;
+      }
+      h1,
+      h2 {
+        font-family: "Bodoni Moda", Didot, "Bodoni 72", serif;
+        font-style: italic;
+        font-weight: 500;
+      }
+
+      .sleeve {
+        position: relative;
+        overflow: hidden;
+        padding: clamp(28px, 4cqi, 56px) clamp(24px, 5cqi, 100px)
+          clamp(48px, 5cqi, 72px);
+        background: #d01c0c;
+      }
+      .intro {
+        position: relative;
+        z-index: 2;
+        font-size: clamp(20px, 2cqi, 28px);
+        font-weight: 500;
+        line-height: 1.3;
+      }
+      .title {
+        position: relative;
+        max-width: 1920px;
+        margin: max(28px, calc(92px - 4cqi)) 0 clamp(100px, 9cqi, 140px);
+      }
+      .title h1 {
+        position: relative;
+        z-index: 2;
+        margin-left: 0.07em;
+        font-size: min(38.4cqi, max(150px, 31cqi), 640px);
+        /* A small optical size gives the crossbar and other thin strokes more weight. */
+        font-variation-settings: "opsz" 14;
+        line-height: 1;
+        letter-spacing: -0.03em;
+      }
+      .record {
+        position: absolute;
+        top: 50%;
+        right: max(-6cqi, -124px);
+        width: clamp(min(284px, 72cqi), 52cqi, 1073px);
+        height: auto;
+        aspect-ratio: 1;
+        transform: translateY(-50%);
+      }
+      .sticker {
+        position: absolute;
+        z-index: 3;
+        top: max(-89px, calc(-60px - 2cqi));
+        right: clamp(18px, 4cqi, 60px);
+        display: grid;
+        place-items: center;
+        width: clamp(min(116px, 28cqi), 13cqi, 220px);
+        aspect-ratio: 1;
+        padding: 8px;
+        border-radius: 50%;
+        background: #ffc800;
+        color: #000;
+        font-size: clamp(min(15px, 4cqi), 1.6cqi, 27px);
+        font-weight: 500;
+        line-height: 1.2;
+        text-align: center;
+        transform: rotate(11deg);
+      }
+      .details {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        gap: 24px;
+        max-width: 560px;
+        font-size: clamp(19px, 1.6cqi, 22px);
+      }
+      .when {
+        font-size: clamp(27px, 3cqi, 42px);
+        font-weight: 500;
+        line-height: 1.15;
+      }
+      .save {
+        font-size: clamp(20px, 1.7cqi, 24px);
+        font-weight: 500;
+        line-height: 1.3;
+      }
+      .rsvp {
+        justify-self: start;
+        padding: 15px 28px;
+        background: #000;
+        color: #fff;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 1.3;
+        text-decoration: none;
+      }
+      .rsvp:hover {
+        background: #fff;
+        color: #000;
+      }
+      .rsvp:focus-visible {
+        outline: 3px solid #ffc800;
+        outline-offset: 3px;
+      }
+
+      .travel {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px 64px;
+        padding: clamp(48px, 5cqi, 72px) clamp(24px, 5cqi, 100px);
+        background: #000;
+      }
+      .travel h2 {
+        flex: 1 1 270px;
+        font-size: clamp(42px, 5cqi, 72px);
+        line-height: 1.05;
+      }
+      .travel p {
+        flex: 1.4 1 270px;
+        max-width: 32em;
+        font-size: clamp(20px, 1.7cqi, 24px);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header class="sleeve">
+        <p class="intro">Sean is turning</p>
+        <div class="title">
+          <svg class="record" viewBox="0 0 1000 1000" aria-hidden="true">
+            <circle cx="500" cy="500" r="500" />
+            <!-- Fifty grooves, one for each year. -->
+            <path
+              d="M322 500a178 178 0 1 0 356 0a178 178 0 1 0-356 0M315.7 500a184.3 184.3 0 1 0 368.6 0a184.3 184.3 0 1 0-368.6 0M309.4 500a190.6 190.6 0 1 0 381.2 0a190.6 190.6 0 1 0-381.2 0M303.1 500a196.9 196.9 0 1 0 393.8 0a196.9 196.9 0 1 0-393.8 0M296.8 500a203.2 203.2 0 1 0 406.4 0a203.2 203.2 0 1 0-406.4 0M290.5 500a209.5 209.5 0 1 0 419 0a209.5 209.5 0 1 0-419 0M284.2 500a215.8 215.8 0 1 0 431.6 0a215.8 215.8 0 1 0-431.6 0M277.9 500a222.1 222.1 0 1 0 444.2 0a222.1 222.1 0 1 0-444.2 0M271.6 500a228.4 228.4 0 1 0 456.8 0a228.4 228.4 0 1 0-456.8 0M265.3 500a234.7 234.7 0 1 0 469.4 0a234.7 234.7 0 1 0-469.4 0M259 500a241 241 0 1 0 482 0a241 241 0 1 0-482 0M252.7 500a247.3 247.3 0 1 0 494.6 0a247.3 247.3 0 1 0-494.6 0M246.4 500a253.6 253.6 0 1 0 507.2 0a253.6 253.6 0 1 0-507.2 0M240.1 500a259.9 259.9 0 1 0 519.8 0a259.9 259.9 0 1 0-519.8 0M233.8 500a266.2 266.2 0 1 0 532.4 0a266.2 266.2 0 1 0-532.4 0M227.5 500a272.5 272.5 0 1 0 545 0a272.5 272.5 0 1 0-545 0M221.2 500a278.8 278.8 0 1 0 557.6 0a278.8 278.8 0 1 0-557.6 0M214.9 500a285.1 285.1 0 1 0 570.2 0a285.1 285.1 0 1 0-570.2 0M208.6 500a291.4 291.4 0 1 0 582.8 0a291.4 291.4 0 1 0-582.8 0M202.3 500a297.7 297.7 0 1 0 595.4 0a297.7 297.7 0 1 0-595.4 0M196 500a304 304 0 1 0 608 0a304 304 0 1 0-608 0M189.7 500a310.3 310.3 0 1 0 620.6 0a310.3 310.3 0 1 0-620.6 0M183.4 500a316.6 316.6 0 1 0 633.2 0a316.6 316.6 0 1 0-633.2 0M177.1 500a322.9 322.9 0 1 0 645.8 0a322.9 322.9 0 1 0-645.8 0M170.8 500a329.2 329.2 0 1 0 658.4 0a329.2 329.2 0 1 0-658.4 0M164.5 500a335.5 335.5 0 1 0 671 0a335.5 335.5 0 1 0-671 0M158.2 500a341.8 341.8 0 1 0 683.6 0a341.8 341.8 0 1 0-683.6 0M151.9 500a348.1 348.1 0 1 0 696.2 0a348.1 348.1 0 1 0-696.2 0M145.6 500a354.4 354.4 0 1 0 708.8 0a354.4 354.4 0 1 0-708.8 0M139.3 500a360.7 360.7 0 1 0 721.4 0a360.7 360.7 0 1 0-721.4 0M133 500a367 367 0 1 0 734 0a367 367 0 1 0-734 0M126.7 500a373.3 373.3 0 1 0 746.6 0a373.3 373.3 0 1 0-746.6 0M120.4 500a379.6 379.6 0 1 0 759.2 0a379.6 379.6 0 1 0-759.2 0M114.1 500a385.9 385.9 0 1 0 771.8 0a385.9 385.9 0 1 0-771.8 0M107.8 500a392.2 392.2 0 1 0 784.4 0a392.2 392.2 0 1 0-784.4 0M101.5 500a398.5 398.5 0 1 0 797 0a398.5 398.5 0 1 0-797 0M95.2 500a404.8 404.8 0 1 0 809.6 0a404.8 404.8 0 1 0-809.6 0M88.9 500a411.1 411.1 0 1 0 822.2 0a411.1 411.1 0 1 0-822.2 0M82.6 500a417.4 417.4 0 1 0 834.8 0a417.4 417.4 0 1 0-834.8 0M76.3 500a423.7 423.7 0 1 0 847.4 0a423.7 423.7 0 1 0-847.4 0M70 500a430 430 0 1 0 860 0a430 430 0 1 0-860 0M63.7 500a436.3 436.3 0 1 0 872.6 0a436.3 436.3 0 1 0-872.6 0M57.4 500a442.6 442.6 0 1 0 885.2 0a442.6 442.6 0 1 0-885.2 0M51.1 500a448.9 448.9 0 1 0 897.8 0a448.9 448.9 0 1 0-897.8 0M44.8 500a455.2 455.2 0 1 0 910.4 0a455.2 455.2 0 1 0-910.4 0M38.5 500a461.5 461.5 0 1 0 923 0a461.5 461.5 0 1 0-923 0M32.2 500a467.8 467.8 0 1 0 935.6 0a467.8 467.8 0 1 0-935.6 0M25.9 500a474.1 474.1 0 1 0 948.2 0a474.1 474.1 0 1 0-948.2 0M19.6 500a480.4 480.4 0 1 0 960.8 0a480.4 480.4 0 1 0-960.8 0M13.3 500a486.7 486.7 0 1 0 973.4 0a486.7 486.7 0 1 0-973.4 0"
+              fill="none"
+              stroke="#454545"
+              stroke-width="2.4"
+            />
+            <circle cx="500" cy="500" r="158" fill="#d01c0c" />
+          </svg>
+          <h1>fifty.</h1>
+          <p class="sticker">Burgers, Beats, and Booze</p>
+        </div>
+        <div class="details">
+          <p class="when">
+            <time datetime="2027-07-31">Saturday, July 31, 2027</time><br />
+            6-10pm<br />
+            New York City
+          </p>
+          <p class="save">Save the date. More details to come!</p>
+          <a
+            class="rsvp"
+            href="https://partiful.com/e/oSPQN9BexzcjRhKuN4MJ?c=08aphVog"
+            >RSVP</a
+          >
+        </div>
+      </header>
+    </main>
+  </body>
+</html>
